@@ -1,0 +1,53 @@
+{
+    "execution_interval": 1,
+    "total_steps": 1,
+    "step_total_minutes": 15,
+    "required_variables": [
+        {
+            "type": "heatpump",
+            "key": "supply_temperature",
+            "name": "supply_temperature"
+        },
+        {
+            "type": "heatpump",
+            "key": "return_temperature",
+            "name": "return_temperature"
+        },
+        {
+            "type": "heatpump",
+            "key": "outdoor_temperature",
+            "name": "outdoor_temperature"
+        },
+        {
+            "type": "heatpump",
+            "key": "power",
+            "name": "power"
+        }
+    ],
+    "required_inputs": [
+        {
+            "type": "heatpump",
+            "key": "setpoint",
+            "name": "Heatpump Setpoint"
+        },
+        {
+            "type": "flowcontrol",
+            "key": "{flow_id}.flow_status",
+            "name": "Living Room Flow"
+        }
+    ],
+    "required_outputs": [
+        {
+            "type": "heatpump",
+            "control_type": "setpoint",
+            "key": "setpoint",
+            "name": "Heatpump Setpoint Action"
+        },
+        {
+            "type": "flowcontrol",
+            "control_type": "flow_status",
+            "key": "{flow_id}",
+            "name": "Living Room Flow Action"
+        }
+    ]
+}

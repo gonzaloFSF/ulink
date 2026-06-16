@@ -1,0 +1,13 @@
+definitions:
+  steps:
+    - step: &unit-tests
+        name: Run unit tests
+        caches:
+          - pip
+        image: python:3.11
+        script:
+          - pip3 install -e ".[tests]"
+          - AWS_DEFAULT_REGION=eu-west-1 pytest -n auto --cov=ulink --cov-report=term-missing --cov-branch --cov-config=.coveragerc tests --cov-fail-under=90
+pipelines:
+  default:
+    - step: *unit-tests

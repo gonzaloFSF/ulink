@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ulink"
+version = "1.0.0"
+description = "ULink simulator (device integrations / EnergyPlus flows)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "ULink Team" }]
+dependencies = [
+  "wandb==0.17.5",
+  "Jinja2==3.1.2",
+  "boto3",
+  "dynaconf",
+  "pandas",
+  "openpyxl",
+  "mlflow",
+  "siapi @ git+https://github.com/gonzaloFSF/siapi.git",
+]
+
+[project.optional-dependencies]
+tests = [
+  "pytest==6.2.5",
+  "pytest-xdist==2.5.0",
+  "pytest-cov>=4.0",
+  "moto[all]==4.1.1",
+  "jmespath>=1.0",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ulink*"]

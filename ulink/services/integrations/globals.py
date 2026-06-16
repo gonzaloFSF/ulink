@@ -1,0 +1,11 @@
+"""Shared wire-format keys for the integrations service and its helpers."""
+
+TYPE_KEY = "type"
+KEY_KEY = "key"
+NAME_KEY = "name"
+VALUE_KEY = "value"
+CONTROL_TYPE_KEY = "control_type"
+ID_KEY = "id"
+TIME_KEY = "time"
+SYSTEM_KEY = "system"
+OBSERVATION_SEARCH_FORMAT = "{type}.{key}"

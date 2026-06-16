@@ -1,0 +1,199 @@
+{
+    "idf_file": "examples/e+/weather-forecast-baseline-constant-case2d-v23-2-0.idf",
+    "weather_file": "examples/e+/SWE_Stockholm.Arlanda.024600_IWEC.epw",
+    "execution_interval": -1,
+    "idf_jinja_variables":[],
+    "required_variables": [
+        {
+            "type": "Zone Radiant HVAC Mass Flow Rate",
+            "key": "FirstFloor:LivingRoom Radiant surface",
+            "name": "Living UFH Water-Flow (kg/s)"
+        },      
+        {
+            "type": "Zone Radiant HVAC Inlet Temperature",
+            "key": "FirstFloor:LivingRoom Radiant surface",
+            "name": "Living UFH Inlet-Temp. (C)"
+        },
+        {
+            "type": "Zone Radiant HVAC Outlet Temperature",
+            "key": "FirstFloor:LivingRoom Radiant surface",
+            "name": "Living UFH Outlet-Temp. (C)"
+        },
+        {
+            "type": "Zone Radiant HVAC Mass Flow Rate",
+            "key": "FirstFloor:Kitchen Radiant surface",
+            "name": "Kitchen UFH Water-Flow (kg/s)"
+        },       
+        {
+            "type": "Zone Radiant HVAC Inlet Temperature",
+            "key": "FirstFloor:Kitchen Radiant surface",
+            "name": "Kitchen UFH Inlet-Temp. (C)"
+        },
+        {
+            "type": "Zone Radiant HVAC Outlet Temperature",
+            "key": "FirstFloor:Kitchen Radiant surface",
+            "name": "Kitchen UFH Outlet-Temp. (C)"
+        },    
+        {
+            "type": "Zone Radiant HVAC Mass Flow Rate",
+            "key": "SecondFloor:Bedroom01 Radiant surface",
+            "name": "Bed01 UFH Water-Flow (kg/s)"
+        },       
+        {
+            "type": "Zone Radiant HVAC Inlet Temperature",
+            "key": "SecondFloor:Bedroom01 Radiant surface",
+            "name": "Bed01 UFH Inlet-Temp. (C)"
+        },
+        {
+            "type": "Zone Radiant HVAC Outlet Temperature",
+            "key": "SecondFloor:Bedroom01 Radiant surface",
+            "name": "Bed01 UFH Outlet-Temp. (C)"
+        },    
+        {
+            "type": "Zone Radiant HVAC Mass Flow Rate",
+            "key": "SecondFloor:Bedroom02 Radiant surface",
+            "name": "Bed02 UFH Water-Flow (kg/s)"
+        },         
+        {
+            "type": "Zone Radiant HVAC Inlet Temperature",
+            "key": "SecondFloor:Bedroom02 Radiant surface",
+            "name": "Bed02 UFH Inlet-Temp. (C)"
+        },
+        {
+            "type": "Zone Radiant HVAC Outlet Temperature",
+            "key": "SecondFloor:Bedroom02 Radiant surface",
+            "name": "Bed02 UFH Outlet-Temp. (C)"
+        },  
+        {
+            "type": "Zone Radiant HVAC Mass Flow Rate",
+            "key": "SecondFloor:Bedroom03 Radiant surface",
+            "name": "Bed03 UFH Water-Flow (kg/s)"
+        },           
+        {
+            "type": "Zone Radiant HVAC Inlet Temperature",
+            "key": "SecondFloor:Bedroom03 Radiant surface",
+            "name": "Bed03 UFH Inlet-Temp. (C)"
+        },
+        {
+            "type": "Zone Radiant HVAC Outlet Temperature",
+            "key": "SecondFloor:Bedroom03 Radiant surface",
+            "name": "Bed03 UFH Outlet-Temp. (C)"
+        },        
+        {
+            "type": "Site Outdoor Air Drybulb Temperature",
+            "key": "Environment",
+            "name": "Outdoor DB Temp. (C)"
+        },
+        {
+            "type": "Site Wind Direction",
+            "key": "Environment",
+            "name": "Site Wind Direction (deg)"
+        },
+        {
+            "type": "Site Wind Speed",
+            "key": "Environment",
+            "name": "Site Wind Speed (m/s)"
+        },
+        {
+            "type": "Site Diffuse Solar Radiation Rate per Area",
+            "key": "Environment",
+            "name": "Diffuse Solar Radiation (W/m2)"
+        },
+        {
+            "type": "Site Direct Solar Radiation Rate per Area",
+            "key": "Environment",
+            "name": "Direct Solar Radiation (m2)"
+        },
+        {
+            "type": "Site Total Sky Cover",
+            "key": "Environment",
+            "name": "Site Sky Cover"
+        }       
+    ],
+    "required_inputs": [
+            {
+                "type": "Zone Mean Air Temperature",
+                "key": "FirstFloor:LivingRoom",
+                "name": "Living-AirTemp(C)"
+            },            
+            {
+                "type": "Zone Mean Air Temperature",
+                "key": "FirstFloor:Kitchen",
+                "name": "Kitchen-AirTemp(C)"
+            },
+            {
+                "type": "Zone Mean Air Temperature",
+                "key": "SecondFloor:Bedroom01",
+                "name": "Bed01-AirTemp(C)"
+            },
+            {
+                "type": "Zone Mean Air Temperature",
+                "key": "SecondFloor:Bedroom02",
+                "name": "Bed02-AirTemp(C)"
+            },                
+            {
+                "type": "Zone Mean Air Temperature",
+                "key": "SecondFloor:Bedroom03",
+                "name": "Bed03-AirTemp(C)"
+            },                         
+            {
+                "type": "Schedule Value",
+                "key": "Living Heating SP SCHED",
+                "name": "Living-Setpoint(C)"
+            },   
+            {
+                "type": "Schedule Value",
+                "key": "Kitchen Heating SP SCHED",
+                "name": "Kitchen-Setpoint(C)"
+            },      
+            {
+                "type": "Schedule Value",
+                "key": "Bed01 Heating SP SCHED",
+                "name": "Bed01-Setpoint(C)"
+            },      
+            {
+                "type": "Schedule Value",
+                "key": "Bed02 Heating SP SCHED",
+                "name": "Bed02-Setpoint(C)"
+            },      
+            {
+                "type": "Schedule Value",
+                "key": "Bed03 Heating SP SCHED",
+                "name": "Bed03-Setpoint(C)"
+            }
+
+    ],
+
+    "required_outputs": [
+        {
+            "type": "Constant Flow Low Temp Radiant",
+            "control_type" : "Water Mass Flow Rate",
+            "key": "FirstFloor:LivingRoom Radiant surface",
+            "name": "Living-WaterFlow(kg/s)"
+        },
+        {
+            "type": "Constant Flow Low Temp Radiant",
+            "control_type" : "Water Mass Flow Rate",
+            "key": "FirstFloor:Kitchen Radiant surface",
+            "name": "Kitchen-WaterFlow(kg/s)"
+        },
+        {
+            "type": "Constant Flow Low Temp Radiant",
+            "control_type" : "Water Mass Flow Rate",
+            "key": "SecondFloor:Bedroom01 Radiant surface",
+            "name": "Bed01-WaterFlow(kg/s)"
+        },
+        {
+            "type": "Constant Flow Low Temp Radiant",
+            "control_type" : "Water Mass Flow Rate",
+            "key": "SecondFloor:Bedroom02 Radiant surface",
+            "name": "Bed02-WaterFlow(kg/s)"
+        },
+        {
+            "type": "Constant Flow Low Temp Radiant",
+            "control_type" : "Water Mass Flow Rate",
+            "key": "SecondFloor:Bedroom03 Radiant surface",
+            "name": "Bed03-WaterFlow(kg/s)"
+        }                      
+    ]
+}
